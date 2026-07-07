@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>エルデの灯 〜いきづく町のRPG〜</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%23242452'/><rect x='6' y='4' width='4' height='8' fill='%23f5d442'/></svg>">
+<style>
+  html, body {
+    margin: 0; padding: 0;
+    background: #14121a;
+    height: 100%;
+    display: flex; align-items: center; justify-content: center;
+    overflow: hidden;
+  }
+  #wrap { text-align: center; }
+  canvas {
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+    background: #000;
+    outline: none;
+  }
+  #hint {
+    color: #8a8496; font-family: sans-serif; font-size: 12px;
+    margin-top: 8px; user-select: none;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="320" height="240"></canvas>
+  <div id="hint">移動: 矢印キー/WASD ｜ 決定・話す: Z/Enter/Space ｜ メニュー・キャンセル: X/Esc</div>
+</div>
+<script src="js/const.js"></script>
+<script src="js/input.js"></script>
+<script src="js/sprites.js"></script>
+<script src="js/time.js"></script>
+<script src="js/data_maps.js"></script>
+<script src="js/data_npcs.js"></script>
+<script src="js/data_enemies.js"></script>
+<script src="js/data_dialogue.js"></script>
+<script src="js/save.js"></script>
+<script src="js/npc_ai.js"></script>
+<script src="js/dialogue.js"></script>
+<script src="js/battle.js"></script>
+<script src="js/field.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
